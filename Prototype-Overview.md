@@ -15,7 +15,7 @@ To use the prototype, at least two pieces of software must first be downloaded:
 There must also be access to monitor speakers that both collaborators can use to listen whilst working on the project. 
 <br>Otherwise, an audio splitter could be used so that collaborators can each use their own headphones to listen from the same PC. 
 
-A second screen (or laptop) should be connected to the PC running the project, as well as extra mouse and  provisions, so that a second participant can view and interact with the project synchronously. 
+A second screen (or laptop) should be connected to the PC running the project, as well as extra mouse and keyboard provisions, so that a second participant can view and interact with the project synchronously. 
 
 Once all hardware and software is installed, any music project or track can be loaded onto the DAW. For the purposes of testing and demonstration I have provided a copy of the reaper project files for a song: [Standing on the Hill](https://drive.google.com/drive/folders/1rCFST86XeC0Ryu_yZglOAmfqT5JxWtEr?usp=sharing). 
 
@@ -39,6 +39,6 @@ This implementation works with two users on different PCs in remote locations. S
 note: Jitsi must be used with a URL similar to the one linked above, as this has specific settings configured to allow for high quality audio transfer
 
 
-Once this software is installed, participants should join the jit.si call and share audio with eachother, then connect to the PC running the DAW through TeamViewer, enabling remote control for participants so they can both use the mouse and keyboard simultaneously. Then the session is ready for remote collaborative mixing/mastering from the participants, similarly as explained in the previous model. 
+Once this software is installed, participants should join the jit.si call and share audio with eachother, then connect to the PC running the DAW through TeamViewer, enabling remote control for participants so they can both use the mouse and  simultaneously. Then the session is ready for remote collaborative mixing/mastering from the participants, similarly as explained in the previous model. 
 
 
