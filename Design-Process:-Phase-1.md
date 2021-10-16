@@ -15,7 +15,7 @@ respectively. To summarise, I will include some extracts from each which describ
 <br>The problem space defined above in the Background Section identifies an area where new designs should be considered – to build some tool that can improve or allow for easier creativity and collaboration between musicians working in the home studio environment. 
 
 
-From the first assignment, I was able to to deduce a set of key points, which could be interpreted into guiding parameters for further design work as well as topics to cover in the interview process (see next section below). 
+From the first assignment, I was able to deduce a set of key points, which could be interpreted into guiding parameters for further design work as well as topics to cover in the interview process (see next section below). 
 
 > 1. 	soundtrak must be perceived as a legitimate tool by its target audience. Musicians and their collaborators have to be able to believe that it is of high quality and will be able to produce good results for them.
 > 2. 	To maintain creative flow, soundtrak needs to allow musicians to collaborate seamlessly whenever they wish to, at a pace that suits them best.
@@ -49,7 +49,7 @@ For each of these interviews (~40 mins each), I used a common set of questions t
 >
 > How did each of these collaborations come about?
 >
-> With each of these collaborations, what sort of means do you use use to communicate with each other?
+> With each of these collaborations, what sort of means do you use to communicate with each other?
 >
 > Have you had occasions where you're working on something asynchronously?
 >
