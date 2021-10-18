@@ -5,7 +5,7 @@ see links to other pages below or in the sidebar ->
 ***
 
 * Conference Poster - link
-* Promotional Video - link
+* Scenarios - link
 
 ***
 
