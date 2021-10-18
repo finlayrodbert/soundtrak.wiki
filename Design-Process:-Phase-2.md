@@ -7,6 +7,13 @@ However, further interactive testing needed to be done to confirm this would be 
 
 Instead, I have been able to use and manipulate a combination of different pieces of pre-existing softwares in a novel way, as a kind of software mashup prototype, which I believe can fruitfully deliver on recreating some key aspects of the soundtrak concept in a way that users can interact with and form opinions on what works, what doesn't and why; such that the design can be improved upon through the prototyping process. 
 
+My objectives for the prototyping process (as stated in the wk10 standup) are: 
+> * How effective are they at facilitating a musical collaboration
+> * Find out what works and why
+> * What improvements could be made to the prototype and overall design
+> * How does it compare to traditional collaboration methods
+> * What workflow/ tasks are best suited for each prototype
+
 
 ### Prototypes
 
