@@ -3,7 +3,6 @@ soundtrak sidebar
 wiki pages: 
 
 * [Home](https://github.com/finlayrodbert/soundtrak/wiki)
-* [Design Process Overview](https://github.com/finlayrodbert/soundtrak/wiki/Design-Process-Overview)
 * [Design Process: Phase 1](https://github.com/finlayrodbert/soundtrak/wiki/Design-Process:-Phase-1)
 * [Design Process: Phase 2](https://github.com/finlayrodbert/soundtrak/wiki/Design-Process:-Phase-2)
 * [Final Design Guidelines](https://github.com/finlayrodbert/soundtrak/wiki/Final-Design-Guidelines)
