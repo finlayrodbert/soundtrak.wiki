@@ -4,7 +4,7 @@ see links to other pages below or in the sidebar ->
 
 ***
 
-* Conference Poster - link
+* [Conference Poster](https://drive.google.com/file/d/1YjtmqLMnSZxy7c7zgsERRbPvCZ6QyrX1/view?usp=sharing)
 * [Scenario Brochure](https://drive.google.com/file/d/1YM9AM9_tCliHL8ldZj5rR-9P1tIgw5q2/view?usp=sharing) - promotional material showing some key features and use cases
 
   #soundtrak
