@@ -47,7 +47,7 @@ I chose not to use this prototype in my testing as I believe the amount of work 
 
 ### Testing & Evaluation
 
-[pics of prototypes during testing](https://drive.google.com/file/d/1yz9BJGLR-1JwexSe1a-jMPtDFPwdJAm7/view?usp=sharing)
+[pics of prototypes during testing](https://drive.google.com/drive/folders/1iGdhiRCSHp6vzPjyK-rqqO3iXnzqyOYe?usp=sharing)
 
 For each of the prototype tests, I arranged a certain activity to be completed for each prototype A and B, then myself and the participant spend ~1-1.5 hours on each task/prototype before having a short followup interview to discuss how their experiences went. 
 
